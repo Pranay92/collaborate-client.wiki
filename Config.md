@@ -2,7 +2,7 @@ Create a file named `config.js`in the root of the directory with following conte
 
 ````
 window.__config = {
-  'apiEndPoint' : 'http://localhost:3000' // this should point to your collaborate server
+  'apiEndPoint' : 'http://localhost:3000' // server endpoint
 };
 ````
 
