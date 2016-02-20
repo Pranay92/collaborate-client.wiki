@@ -2,7 +2,8 @@ Create a file named `config.js`in the root of the directory with following conte
 
 ````
 window.__config = {
-  'apiEndPoint' : 'http://localhost:3000' // server endpoint
+  'apiEndPoint' : 'http://localhost:3000', // api endpoint
+  'socketEndPoint' : 'http://localhost:3001' // socket endpoint
 };
 ````
 
